@@ -16,7 +16,11 @@ Supported adapters:
 Please report all bugs on [issue tracker](http://code.google.com/p/ejtagproxy/issues/list).
 
 # Download #
-  * [ejtagproxy-1.0.zip](http://ejtagproxy.googlecode.com/files/ejtagproxy-1.0.zip) (402 kb) - sources and Windows binary.
+  * [ejtagproxy-1.0.zip](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/files/ejtagproxy-1.0.zip) (402 kb) - EJTAGproxy sources and Windows binary.
+  * [insight-6.8-1-mipsel-linux.tgz](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/files/insight-6.8-1-mipsel-linux.tgz) - Insight and GDB 6.8-1 for MIPS32, linux binary
+  * [insight-6.6-mipsel-mingw.zip](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/files/insight-6.6-mipsel-mingw.zip) - Insight and GDB 6.6 for MIPS32, windows binary, use with MinGW/Msys
+  * [insight-6.6-src-mingw.zip](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/files/insight-6.6-src-mingw.zip) - Sources of Insight/GDB 6.6, with patches for MinGW
+
 
 # Usage #
 ```

@@ -1,7 +1,7 @@
 EJTAGproxy is a utility for connecting GNU debugger to [PIC32 microcontrollers](http://www.microchip.com/en_US/family/32bit/) via JTAG or ICSP adapter.
 
-| ![http://ejtagproxy.googlecode.com/svn/wiki/images/gdb-logo.png](http://ejtagproxy.googlecode.com/svn/wiki/images/gdb-logo.png) | ![http://ejtagproxy.googlecode.com/svn/wiki/images/microchip-pic32.png](http://ejtagproxy.googlecode.com/svn/wiki/images/microchip-pic32.png) | ![http://ejtagproxy.googlecode.com/svn/wiki/images/mips-logo.png](http://ejtagproxy.googlecode.com/svn/wiki/images/mips-logo.png) |
-|:--------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------|
+| ![gdb-logo.png](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/images/gdb-logo.png) | ![microchip-pic32.png](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/images/microchip-pic32.png) | ![mips-logo.png](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/images/mips-logo.png) |
+|:----------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------|
 
 Supported adapters:
   * [Microchip PICkit2](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en023805)
