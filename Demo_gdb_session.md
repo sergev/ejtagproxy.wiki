@@ -1,6 +1,10 @@
 # Example of gdb session #
 
-Board: [Microstick II](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en556208) with adapted PICkit3 scripting firmware (download [here](http://vak-opensource.googlecode.com/svn/trunk/microcontrollers/ms2upgrade/pk3img020000-microstick2.hex)).
+Board: [Microstick II](https://www.microchip.com/developmenttools/ProductDetails/DM330013-2)
+with adapted PICkit3 scripting firmware (download
+[here](https://github.com/sergev/vak-opensource/raw/master/microcontrollers/ms2upgrade/pk3img020000-microstick2.hex)).
+
+![microstick-ii.png](https://raw.githubusercontent.com/wiki/sergev/ejtagproxy/images/microstick-ii.png)
 
 # ejtagproxy log #
 ```
@@ -32,6 +36,10 @@ This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.  Type "show copying"
 and "show warranty" for details.
 This GDB was configured as "--host=i386-apple-darwin10.4.0 --target=mipsel-elf32"...
+(gdb) set remote hardware-breakpoint-limit 6
+(gdb) set remote hardware-watchpoint-limit 2
+(gdb) set endian little
+The target is assumed to be little endian
 (gdb) target remote localhost:2000
 0xbfc00000 in ?? ()
 (gdb) b main
@@ -56,17 +64,17 @@ udelay (usec=<value optimized out>) at flash.c:57
 #1  0x9fc00118 in main () at flash.c:96
 (gdb) i reg
           zero       at       v0       v1       a0       a1       a2       a3
- R0   00000000 00000000 0f4033d1 0fac0ff9 00f42400 00000000 00000000 00000000 
+ R0   00000000 00000000 0f4033d1 0fac0ff9 00f42400 00000000 00000000 00000000
             t0       t1       t2       t3       t4       t5       t6       t7
- R8   00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 
+ R8   00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
             s0       s1       s2       s3       s4       s5       s6       s7
- R16  bf88603c 00000001 bf88613c 00000100 0007a120 00000000 00000000 00000000 
+ R16  bf88603c 00000001 bf88613c 00000100 0007a120 00000000 00000000 00000000
             t8       t9       k0       k1       gp       sp       s8       ra
- R24  00000000 00000000 00000000 00000000 a0000000 a0000fd8 00000000 9fc00118 
+ R24  00000000 00000000 00000000 00000000 a0000000 a0000fd8 00000000 9fc00118
             sr       lo       hi      bad    cause       pc
-      00000000 b8d52c8f 72e9e56d bf5c729b b0800038 9fc00038 
+      00000000 b8d52c8f 72e9e56d bf5c729b b0800038 9fc00038
            fsr      fir
-      00000000 00000000 
+      00000000 00000000
 (gdb) b udelay
 Breakpoint 2 at 0x9fc00020: file flash.c, line 51.
 (gdb) c
