@@ -4,7 +4,7 @@ For this demo, you will need:
 
  * A Linux workstation.
 
- * [chipKIT Wi-Fire](https://store.digilentinc.com/chipkit-wi-fire-wifi-enabled-mz-microcontroller-board/) board with some application programmed. Fir this demo I use a [LiteBSD](http://litebsd.org) kernel programmed into PIC32 Flash memory, and filesystem installed onto micro-SD card.
+ * [chipKIT Wi-Fire](https://store.digilentinc.com/chipkit-wi-fire-wifi-enabled-mz-microcontroller-board/) board with some application programmed. For this demo I use a [LiteBSD](http://litebsd.org) kernel programmed into PIC32 Flash memory, and filesystem installed onto micro-SD card.
 
  * [Bus Blaster for MIPS](https://www.seeedstudio.com/Bus-Blaster-V3c-for-MIPS-Kit-p-2258.html) as EJTag-to-USB adapter.
 
@@ -57,7 +57,7 @@ GDB proxy for Microchip PIC32 processors, Version 1.0.34
 ejtagproxy: waiting on TCP port 2000
 ```
 
-Ejtagroxy will translate GDB requests via Bas Blaster to the target PIC32 processor.
+Ejtagroxy will translate GDB requests via Bus Blaster to the target PIC32 processor.
 
 ## 5. Start GDB
 
